@@ -5,7 +5,7 @@ namespace Nplus1Demo;
 public class ConsoleApp
 {
 
-    AppDbContext db;
+    private AppDbContext db;
     public async Task Run(AppDbContext context)
     {
         db = context;

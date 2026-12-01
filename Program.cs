@@ -25,10 +25,7 @@ var options = new DbContextOptionsBuilder<AppDbContext>()
 // main arena for show (show must go on)
 
 await using var db = new AppDbContext(options);
-
 await (new ConsoleApp()).Run(db);
-
-
 await db.Database.CloseConnectionAsync();
 
 // +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
