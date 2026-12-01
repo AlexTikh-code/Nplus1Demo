@@ -23,4 +23,9 @@ public class Employee
     public virtual Department Department { get; set; } = null!;
 }
 
+public record EmployeeDTO(int employeeID, string employeeName, string departmentName);
+public record DepartmentDTO(int departmenID, string departmentName, ICollection<Model.Employee> empls);
+
+
+
 
