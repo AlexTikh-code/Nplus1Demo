@@ -14,9 +14,9 @@ public class ConsoleApp
             Console.WriteLine("Choose what to show:");
             Console.WriteLine("0 - for exit");
             Console.WriteLine("1 - for N + 1 problem (Lazy loading)");
-            Console.WriteLine("2 - Eager loading)");
-            Console.WriteLine("3 - Explicit loading)");
-            Console.WriteLine("4 - Projection loading)");
+            Console.WriteLine("2 - Eager loading");
+            Console.WriteLine("3 - Explicit loading");
+            Console.WriteLine("4 - Projection loading");
             switch (int.Parse(Console.ReadLine()))
             {
                 case 0:
